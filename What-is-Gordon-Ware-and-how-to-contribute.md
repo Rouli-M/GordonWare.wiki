@@ -15,8 +15,11 @@ We're coding in C# and we're using [MonoGame](http://www.monogame.net/) to handl
 
 **How can I contribute ?**
 
-I you want to participate in the project, you can create your own minigame and add it to the game! In order to do this, you will need a code editor (like [Visual Studio](https://visualstudio.microsoft.com/fr/vs)) and MonoGame. Once both are installed on you computer, you can clone the repo and get started.
-You'll need to create a new class that will inherit from the MiniGame class. There are already some templates in the code that you can compare your class to. We're also trying to keep the code as clear as possible. If you have any question or suggestion, please let us know!
+I you want to participate in the project, you can create your own minigame and add it to the game! In order to do this, you will need a code editor ([Visual Studio](https://visualstudio.microsoft.com/fr/vs) is recommended) and [MonoGame](http://www.monogame.net/downloads/). Once both are installed on you computer, you can clone the repo and get started.
+You'll need to create a new class (right click on the project > add > new item > Class > NameGame.cs with NameGame being the name of your mini-game, ending with Game).
+Your class must inherit from the MiniGame class, but don't worry, there's a template class named TemplateGame that you can copy in your own class with everything required inside it.
+
+There are already some mini-games in the code that you can compare your class to. We're also trying to keep the code as clear as possible. If you have any question or suggestion, please let us know!
 
 
 **Where could I learn more about Gordon?**
